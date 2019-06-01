@@ -24,7 +24,7 @@ Basic, Advanced and Pro (Maybe four, the forth being the free? with up to 5 user
 * Hosting Cost : _80$/month_
 
 ## Subscription plan
-* **Basic** : _25$/month_ - Would include a limited set of components, possible an upper limit of users / session 
+* **Basic** : _25$/month_ - Would include a limited set of components, an upper limit of users / session 
 * **Pro** :  _85$/month_ - A few more components, higher limit of users / session
 * **Advanced** :  _165$/month_ - All components, access to newly released components ahead of others, no limit users / session
 
