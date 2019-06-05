@@ -5,3 +5,6 @@ Create a socket emit event in Guest page that triggers a socket listener on the 
 
 ### Multiple choice /quiz room type 
 A component / room type to handle multiple choice quizzes with the correct answer highlighted after input.
+
+### Voting
+Enable lecturers to start new voting rounds with dynamic options during the lecture.
