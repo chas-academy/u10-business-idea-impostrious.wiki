@@ -15,15 +15,17 @@ Development of new components would be encouraged due to the easy integration in
 
 This would prolong the market value and longevity of our app by mirroring the need of our customers and market.
 
-The monthly subscription model would be based upon many other such models by offering three different subscriptions,
-Basic, Advanced and Pro (Maybe four, the fourth being the free? with up to 5 users, limited functionality, and possibly ads? All other options would be add free)
+The monthly subscription model would be based upon many other such models by offering different tiered-subscriptions,
+
+*Free*, *Basic*, *Advanced* and *Pro*,
 
 ## Expenses
 * Digital Ocean Droplet Standard: : _5$/month_
 * BuddyWorks Pro Plan : _75$/month_
 * Hosting Cost : _80$/month_
 
-## Subscription plan
+## Subscription plan tiers
+* **Free** : _$0/month_ - Free up to 5 users, functionality becomes limited, and added revenue by ads
 * **Basic** : _25$/month_ - Would include a limited set of components, an upper limit of users / session 
 * **Pro** :  _85$/month_ - A few more components, higher limit of users / session
 * **Advanced** :  _165$/month_ - All components, access to newly released components ahead of others, no limit users / session
