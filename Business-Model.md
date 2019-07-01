@@ -15,8 +15,8 @@ Development of new components would be encouraged due to the easy integration in
 
 This would prolong the market value and longevity of our app by mirroring the need of our customers and market.
 
-The montly subscription model would be based upon many other such models by offering three different subscriptions,
-Basic, Advanced and Pro (Maybe four, the forth being the free? with up to 5 users, limited functionality, and possibly ads? All other options would be add free)
+The monthly subscription model would be based upon many other such models by offering three different subscriptions,
+Basic, Advanced and Pro (Maybe four, the fourth being the free? with up to 5 users, limited functionality, and possibly ads? All other options would be add free)
 
 ## Expenses
 * Digital Ocean Droplet Standard: : _5$/month_
